@@ -15,7 +15,7 @@ def estimate_pi(n, k):
 
 
 n = int(input("Podaj liczbę iteracji n: "))
-k = int(input("Podaj liczbę kroków k: "))
+k = int(input("Podaj krok k: "))
 
 pi_est = estimate_pi(n, k)
 print(f"Przybliżenie dla n = {n}: {pi_est}")
