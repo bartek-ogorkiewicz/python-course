@@ -21,7 +21,7 @@ class Ułamek:
         return f"{self.licznik}/{self.mianownik}"
 
     def __repr__(self):
-        return f"{self.licznik}/{self.mianownik}"
+        return str(self)
 
     def __eq__(self, other):
         return self.licznik * other.mianownik == other.licznik * self.mianownik
@@ -79,8 +79,15 @@ x, y = Ułamek(6, 8), Ułamek(5, -6)
 print(f"{x=}, {y=}")
 print(f"{x + y = }, {x - y = }, {x * y = }, {x / y = }")
 print(f"{x == y = }, {x != y = }, {x < y = }, {x <= y = }, {x > y = }, {x >= y = }")
+z = Ułamek(0, -5)
+print(f"{z=}, {x - x = }, {x * z = }, {x + z == x = }")
 
 try:
     Ułamek(1, 0)
 except AssertionError as e:
     print("Ułamek(1, 0):", e)
+
+try:
+    x / z
+except AssertionError as e:
+    print("x / z:", e)
