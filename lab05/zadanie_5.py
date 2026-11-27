@@ -14,8 +14,8 @@ class Ułamek:
         licznik = licznik // d
         mianownik = mianownik // d
 
-        self.licznik = licznik
-        self.mianownik = mianownik
+        self._licznik = licznik
+        self._mianownik = mianownik
 
     def __str__(self):
         return f"{self.licznik}/{self.mianownik}"
@@ -73,6 +73,14 @@ class Ułamek:
         nowy_mianownik = b * c
 
         return Ułamek(nowy_licznik, nowy_mianownik)
+
+    @property
+    def licznik(self):
+        return self._licznik
+
+    @property
+    def mianownik(self):
+        return self._mianownik
 
 
 x, y = Ułamek(6, 8), Ułamek(5, -6)
